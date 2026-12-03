@@ -2,7 +2,7 @@
   "name": "to-query",
   "description": "Parse a request URL into a typed query object with camelCase keys, booleans, and number casting.",
   "homepage": "https://github.com/Kikobeats/to-query",
-  "version": "1.6.23",
+  "version": "1.6.24",
   "main": "index.js",
   "author": {
     "email": "josefrancisco.verdu@gmail.com",

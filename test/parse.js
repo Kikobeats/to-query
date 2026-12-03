@@ -1,6 +1,6 @@
 'use strict'
 
-const test = require('ava')
+const test = require('ava').default
 const parse = require('../parse')
 
 test('plain object', t => {

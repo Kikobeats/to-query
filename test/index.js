@@ -1,6 +1,6 @@
 'use strict'
 
-const test = require('ava')
+const test = require('ava').default
 const createQuery = require('..')
 
 const isUrlHttp = require('is-url-http')
